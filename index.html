@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UFO Invasion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Top UI Bar -->
+        <div id="ui-bar">
+            <div id="score-board">SCORE: <span id="score-val">0</span></div>
+            <div id="level-board"><span id="level-val">TRIAL</span></div>
+        </div>
+
+        <!-- Star Inventory Display -->
+        <div id="star-container">STARS: <span id="star-count">⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐</span></div>
+        
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        
+        <!-- Home Screen / Start Screen -->
+        <div id="home-screen" class="overlay">
+            <h1 class="title-glow">UFO INVASION</h1>
+            <p class="subtitle">THE EARTH'S LAST STAND</p>
+            <div class="instructions">
+                <p>◀ ▶ Arrow keys to dodge</p>
+                <p>Survive the timer to clear levels</p>
+            </div>
+            <button id="start-btn">LAUNCH MISSION</button>
+        </div>
+        
+        <!-- Celebration Screen -->
+        <div id="celebration-screen" class="overlay hidden">
+            <h1 class="victory-glow">LEVEL CLEARED!</h1>
+            <p id="celebration-text">You earned a Galactic Star!</p>
+            <div id="earned-star" class="star-display">⭐</div>
+            <button id="next-btn">NEXT LEVEL</button>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="overlay hidden">
+            <h1 class="fail-glow">SHIP DESTROYED</h1>
+            <p>Final Score: <span id="final-score">0</span></p>
+            <button id="restart-btn">REDEPLOY</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
